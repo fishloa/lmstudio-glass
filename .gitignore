@@ -1,0 +1,9 @@
+build/
+.DS_Store
+*.dSYM
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+.xcode/
+xcuserdata/
+*.xcuserstate
